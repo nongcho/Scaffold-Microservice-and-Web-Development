@@ -1,11 +1,3 @@
-# 📌 ความคืบหน้าล่าสุด
-
-**อัปเดตล่าสุด:** 9/12/69
-
-ดูรายละเอียดทั้งหมดที่ [docs/progress-log.md](docs/progress-log.md)
-
----
-
 # Microservices and Web Development starter
 
 This repository is a student starting point for two courses. Each course has an independent package and Bun lockfile; shared development guidance is in [docs/index.md](docs/index.md). Weekly lessons and assignment instructions are provided separately by the instructor.
