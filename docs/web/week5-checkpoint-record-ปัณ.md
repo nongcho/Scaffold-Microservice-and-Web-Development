@@ -1,3 +1,0 @@
-| ชื่อ/รหัสผู้เรียน | Act 1: อธิบาย user flow และกรณีผิดพลาด | Act 2: อธิบาย async/fetch/type | Act 3: แยก HTTP/network error | สถานะ/สิ่งที่ต้องแก้ |
-| --- | --- | --- | --- | --- |
-| ปัณ 20 | เลือกเมนูและจำนวน → ระบุเวลารับ → ส่งคำสั่งซื้อ → เห็นผลการสั่ง; เมนูหมด/เวลาไม่ถูกต้อง: แจ้งให้เลือกใหม่ ระบบตรวจความพร้อมเมนูและเวลารับก่อนยืนยัน | ใช้ async/await เรียก globalThis.fetch("/week5/catalog.json") พร้อมกำหนด type CourtItem (id, name, unitPriceSatang, hour, available) | แยก 4 สถานะ: สำเร็จ, ว่าง ([] -> ไม่มีสนามให้จอง), HTTP error (!response.ok -> โหลดข้อมูลไม่สำเร็จ), network error (catch -> เชื่อมต่อไม่ได้) | ผ่าน Action 1-3 |
